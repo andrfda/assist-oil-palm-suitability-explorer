@@ -1,0 +1,2 @@
+NASA Earth Observatory, Blue Marble: Next Generation. Imagery by Reto Stöckli, NASA Earth Observatory. https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/
+Source file: bmng.jpg, matplotlib basemap-data 2.0.0. Source package: https://pypi.org/project/basemap-data/2.0.0/ ; LGPL-3.0-or-later package license. Adaptation: reprojection EPSG:4326 to EPSG:3857, resampling, XYZ JPEG tiles z0–4. Global low-resolution contextual imagery, not 2025 research data.

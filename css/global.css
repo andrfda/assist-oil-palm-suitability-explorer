@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+:root{
+  --aqua:#6BBAA7;
+  --sunshine:#FBA100;
+  --lavender:#6C648B;
+  --dusty-rose:#B6A19E;
+  --dark:#20363a;
+  --paper:#f6f4f1;
+  --ink:#233638;
+  --white:#fff;
+  --font:Montserrat,Arial,sans-serif;
+  --page-gutter:clamp(24px,6.2vw,106px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sunshine);outline-offset:5px}
+img{display:block;max-width:100%}
+.skip{position:fixed;top:10px;left:10px;padding:10px 16px;background:var(--white);color:var(--ink);z-index:100;transform:translateY(-160%)}
+.skip:focus{transform:none}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:6px;padding:15px 25px;font-size:14px;line-height:1.35;font-weight:700;min-height:53px;transition:background .2s,transform .2s,border-color .2s}
+.button:hover{transform:translateY(-2px)}
+.button-primary{background:var(--sunshine);color:#25322f;border:1px solid var(--sunshine)}
+.button-primary:hover{background:#ffc14c;border-color:#ffc14c}
+.button-secondary{color:white;border:1px solid rgba(255,255,255,.6);background:rgba(26,49,48,.17)}
+.button-secondary:hover{background:rgba(255,255,255,.15);border-color:white}
+.button svg{width:20px;height:20px;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

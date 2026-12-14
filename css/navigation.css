@@ -1,0 +1,52 @@
+/* Shared navigation across the homepage and individual research pages. */
+.full-navigation .nav-container {
+  padding-inline: clamp(24px, 3.9vw, 76px);
+  gap: 24px;
+}
+.full-navigation .brand { flex: 0 0 auto; }
+.full-navigation nav { gap: 16px; font-size: 13px; }
+.full-navigation nav a { white-space: nowrap; }
+.full-navigation .nav-cta { padding: 11px 12px; }
+.full-navigation .nav-cta[aria-current="page"] {
+  background: rgba(107,186,167,.19);
+  border-color: var(--aqua);
+}
+.content-page { min-height:100svh; display:flex; flex-direction:column; }
+.content-page > main { flex:1; }
+.content-page > .site-header {
+  background: linear-gradient(110deg, #20363a, #324b4d 65%, #4e5263);
+  color: var(--white);
+}
+.placeholder-main {
+  display:grid; place-items:center; padding:80px var(--page-gutter);
+  background:var(--paper);
+}
+.placeholder-content { text-align:center; max-width:700px; }
+.placeholder-mark {
+  display:grid; place-items:center; margin:0 auto 24px; width:78px; height:78px;
+  border:1px solid var(--aqua); border-radius:16px; color:#326c64;
+  background:#e1eee8;
+}
+.placeholder-mark svg{ width:40px;height:40px; }
+.placeholder-eyebrow {font-size:.78rem;color:var(--lavender);font-weight:700;letter-spacing:.14em; }
+.placeholder-content h1 {
+  margin:14px 0 16px;font-size:clamp(2.15rem,5vw,4rem);line-height:1.12;
+  letter-spacing:-.045em;
+}
+.placeholder-content > p:not(.placeholder-eyebrow) {color:#405452;font-size:1rem;margin:0 auto 28px;max-width:510px;}
+@media (min-width:1280px) {
+  .full-navigation nav {gap:18px; font-size:13px;}
+}
+@media(max-width:1180px) {
+  .full-navigation .nav-container{padding-inline:var(--page-gutter);}
+  .full-navigation .mobile-toggle{display:flex;}
+  .full-navigation nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    padding:20px var(--page-gutter);background:#263d3f;
+    border-bottom:1px solid #687c78;align-items:stretch;gap:11px;
+    font-size:14px;
+  }
+  .full-navigation nav.is-open{display:flex;flex-direction:column;}
+  .full-navigation nav>a{width:max-content;max-width:100%;}
+  .full-navigation .nav-cta{width:max-content;}
+}

@@ -1,0 +1,92 @@
+{
+  "x_names": [
+    "elevation",
+    "slope",
+    "precipitation",
+    "soil_clay",
+    "soil_sand",
+    "peatland",
+    "distance_road",
+    "distance_river",
+    "distance_settlement"
+  ],
+  "channels": [
+    "elevation",
+    "slope",
+    "precipitation",
+    "soil_clay",
+    "soil_sand",
+    "distance_road",
+    "distance_river",
+    "distance_settlement",
+    "peatland_0",
+    "peatland_1",
+    "peatland_2",
+    "peatland_3",
+    "peatland_4"
+  ],
+  "groups": {
+    "elevation": [
+      0
+    ],
+    "slope": [
+      1
+    ],
+    "precipitation": [
+      2
+    ],
+    "soil_clay": [
+      3
+    ],
+    "soil_sand": [
+      4
+    ],
+    "distance_road": [
+      5
+    ],
+    "distance_river": [
+      6
+    ],
+    "distance_settlement": [
+      7
+    ],
+    "peatland": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "mu": [
+    74.02391815185547,
+    8.728336334228516,
+    3191.36474609375,
+    41.745826721191406,
+    25.875003814697266,
+    8.393427848815918,
+    6.756693363189697,
+    7.184045314788818,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sd": [
+    129.9540252685547,
+    13.482748031616211,
+    158.96072387695312,
+    3.3815627098083496,
+    3.5668320655822754,
+    7.346754550933838,
+    4.576930522918701,
+    4.890481948852539,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "window": 15
+}

@@ -1,0 +1,8 @@
+{
+  "rendah_sedang": 0.5742254853248596,
+  "dasar_rendah_sedang": "F1 maksimum pada validation",
+  "sedang_tinggi": 0.8381547331809998,
+  "dasar_sedang_tinggi": "tidak ada target precision yang tercapai; ambang tertinggi dengan recall validation >= 0.20",
+  "precision_validation_pada_T": 0.5374449339207048,
+  "recall_validation_pada_T": 0.20032840722495895
+}

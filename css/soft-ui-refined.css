@@ -1,0 +1,38 @@
+/* Refined Soft UI: geometry and depth only. Original brand palette is inherited.
+   Home is intentionally not linked to this sheet. Map imagery and Leaflet panes are untouched. */
+:root {
+  --ui-depth: 0 4px 0 #273b3820, 8px 12px 21px #30322d24, -5px -5px 14px #ffffffad, inset 0 1px 1px #ffffffb0;
+  --ui-depth-small: 0 3px 0 #273b3824, 4px 6px 10px #30322d26, -3px -3px 7px #ffffffa0, inset 0 1px 1px #ffffffa0;
+  --ui-inset: inset 3px 4px 8px #30322d24, inset -3px -3px 7px #ffffffb8;
+  --ui-dark-depth: 0 4px 0 #122b3240, 7px 11px 20px #102c3440, inset 0 1px 0 #ffffff24;
+}
+.content-page :is(.criterion-card,.dependent-card,.study-stat,.study-panel,.member-card,.benefit-card,.soft-panel,.stat-card) {
+  border-radius:22px; box-shadow:var(--ui-depth); border:1px solid #ffffffa0;
+}
+.content-page :is(.project-panel,.research-objective) {border-radius:24px;box-shadow:var(--ui-dark-depth);}
+.content-page :is(.criterion-code,.category-icon,.stat-icon,.stage-num) {border-radius:13px;box-shadow:var(--ui-depth-small);}
+.content-page :is(.criterion-measure,.criterion-meta,.map-selection,.confusion-cell,.detail-row>div,.map-frame,.bar-track,.importance-track) {border-radius:13px;box-shadow:var(--ui-inset);}
+.content-page .map-card img {border-radius:15px;}
+.content-page .map-card img.potential-raster {object-fit:contain;}
+.content-page :is(.button,.nav-cta,.stage-card,.district-button,.soft-link,.location-pill,.year-pill,.project-year) {transition:transform .2s ease-out,box-shadow .2s ease-out,background-color .2s ease-out;}
+.content-page :is(.button,.stage-card,.district-button) {box-shadow:var(--ui-depth-small);}
+.content-page .button {border-radius:999px;}
+.content-page .stage-card {border-radius:17px;}
+.content-page .district-button {border-radius:11px;}
+.content-page :is(.stage-card,.district-button,.button):hover {transform:translateY(-2px);}
+.content-page :is(.stage-card,.district-button,.button):active,
+.content-page .stage-card[aria-pressed=true], .content-page .district-button[aria-pressed=true] {transform:translateY(1px);box-shadow:var(--ui-inset);}
+.map-app .floating {border-radius:21px;box-shadow:0 5px 0 #102c3433,0 12px 28px #102c3455,inset 0 1px 1px #ffffffa0;}
+.map-app .layer-item {border-radius:12px;box-shadow:var(--ui-depth-small);margin:7px 0;padding:6px 9px;}
+.map-app .map-tools button {border-radius:12px;box-shadow:var(--ui-dark-depth);}
+.map-app :is(.solo-button,.retry-base,.import-button) {border-radius:999px;box-shadow:var(--ui-depth-small);}
+.map-app .panel-body input[type=search] {border-radius:13px;box-shadow:var(--ui-inset);}
+.map-app .map-header button {border-radius:12px;box-shadow:0 3px 0 #0c242840,inset 0 1px 0 #ffffff24;}
+.map-app :is(.map-tools button,.solo-button,.retry-base,.map-header button) {transition:transform .2s ease-out,box-shadow .2s ease-out;}
+.map-app :is(.map-tools button,.solo-button,.retry-base,.map-header button):hover {transform:translateY(-1px);}
+.map-app :is(.map-tools button,.solo-button,.retry-base):active {transform:translateY(1px);box-shadow:var(--ui-inset);}
+.map-app .layer-options input[type=range] {appearance:none;height:8px;background:#e0ded9;border-radius:12px;box-shadow:var(--ui-inset);}
+.map-app .layer-options input[type=range]::-webkit-slider-thumb {appearance:none;width:15px;height:15px;border-radius:50%;background:var(--aqua);border:1px solid #ffffffb0;box-shadow:0 2px 4px #263b3650;cursor:pointer;}
+.map-app .layer-options input[type=range]::-moz-range-thumb {width:14px;height:14px;border-radius:50%;background:var(--aqua);border:1px solid #ffffffb0;box-shadow:0 2px 4px #263b3650;cursor:pointer;}
+.map-app .layer-options input[type=range]:focus-visible {outline:2px solid var(--sunshine);outline-offset:4px;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}

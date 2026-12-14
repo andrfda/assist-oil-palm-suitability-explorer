@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#273c42" name="theme-color"/>
+<title>Key Findings | Oil Palm Suitability Explorer</title>
+<link href="assets/images/mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/hero.css" rel="stylesheet"/>
+<link href="css/navigation.css" rel="stylesheet"/>
+<link href="css/prototype.css" rel="stylesheet"/>
+<link href="css/page-transitions.css" rel="stylesheet"/>
+<link href="css/soft-ui-refined.css" rel="stylesheet"/></head>
+<body class="content-page prototype-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header full-navigation">
+<div class="nav-container">
+<a aria-label="Oil Palm Suitability Explorer home" class="brand" href="index.html">
+<img alt="" height="47" src="assets/images/mark.svg" width="47"/>
+<span>Oil Palm <strong>Suitability Explorer</strong></span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" id="site-nav">
+<a href="index.html">Home</a>
+<a href="research.html">Research Overview</a>
+<a href="study-area.html">Study Area</a>
+<a href="variables.html">Data &amp; Variables</a>
+<a href="methodology.html">Methodology</a>
+<a aria-current="page" href="findings.html">Key Findings</a>
+<a href="about.html">About Us</a>
+<a class="nav-cta" href="webgis.html">Explore WebGIS</a>
+</nav>
+</div>
+</header>
+<main class="prototype-main" id="main" lang="id"><div class="prototype-container"><div class="draft-heading"><p class="eyebrow"><i></i>RESEARCH RESULTS</p><h1>Key Findings</h1><p>Temuan pemodelan kesesuaian relatif lahan perkebunan kelapa sawit di Ketapang.</p></div><div class="stat-grid" id="stat-grid"></div><div class="section-head"><div><p class="eyebrow">MODEL EVALUATION</p><h2>Model performance</h2></div></div><div class="metric-grid" id="metrics"></div><div class="two-col"><div class="soft-panel"><h3>CNN vs Random Forest</h3><p class="muted">ROC-AUC dan Average precision pada test set</p><div id="compare-chart"></div></div><div class="soft-panel"><h3>Confusion matrix</h3><p class="muted" id="threshold"></p><div id="confusion"></div><p class="source-note">Baris = label referensi; kolom = prediksi.</p></div></div><div class="two-col"><div class="soft-panel"><h3>Training &amp; validation loss</h3><div id="learning-chart"></div></div><div class="soft-panel"><h3>ROC curve</h3><div id="roc-chart"></div></div></div><div class="soft-panel"><h3>Precision–recall curve</h3><div id="pr-chart"></div></div><div class="section-head"><div><p class="eyebrow">SPATIAL DRIVERS</p><h2>Feature importance</h2></div></div><div class="soft-panel"><div id="importance"></div><p class="source-note">Penurunan ROC-AUC validation (3 ulangan). Importance bukan bukti kausalitas.</p></div><div class="section-head"><div><p class="eyebrow">RQ1 · SPATIAL SIMILARITY</p><h2>Spatial distribution</h2></div></div><div class="two-col spatial-grid"><div class="soft-panel map-card"><img alt="Raster klasifikasi CNN noMill Ketapang, pratinjau" src="assets/images/results/class.png"/><div id="class-legend"></div></div><div class="soft-panel"><h3>Distribusi luas kelas</h3><div id="area-bars"></div><div class="table-scroll"><table id="area-table"></table></div></div></div><div class="soft-panel"><h3>Non-sawit tinggi per kecamatan</h3><div class="table-scroll"><table id="district-table"></table></div></div><div class="section-head"><div><p class="eyebrow">RQ3 · NON-OIL PALM</p><h2>Non-oil palm similarity</h2></div></div><div class="two-col spatial-grid"><div class="soft-panel map-card"><img alt="Peta persebaran sawit dan kelas kemiripan lahan non-sawit" class="potential-raster" src="assets/images/results/georef-potential.png"/></div><div class="soft-panel"><h3>Sensitivity &amp; interpretation</h3><p>Ambang kelas Tinggi 0,838155 dipilih berdasarkan recall validation minimal 20% karena target precision 60–80% tidak tercapai. Pada ambang ini, precision validation 53,74% dan recall 20,03%.</p><p>Output RQ3 menunjukkan 77.846,85 ha lahan non-sawit berkemiripan tinggi. Kelas skor bukan penilaian kelayakan agronomis, legalitas pengembangan, ataupun prediksi konversi.</p><p class="source-note">Proporsi sawit test pada kelas Tinggi (36,36%; n=209) lebih rendah daripada kelas Sedang (44,29%; n=797). Interpretasi kelas memerlukan kehati-hatian.</p></div></div><div class="page-actions"><a class="button button-primary" href="webgis.html">Explore WebGIS →</a></div></div></main>
+<footer class="site-footer"><span>Oil Palm Suitability Explorer</span></footer>
+<script defer="" src="js/navigation.js"></script>
+<script defer="" src="js/prototype-data.js"></script>
+<script defer="" src="js/prototype.js"></script>
+</body>
+</html>

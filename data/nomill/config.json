@@ -1,0 +1,34 @@
+{
+  "run_name": "cnn_noMill_patch15_seed42",
+  "seed": 42,
+  "x_names": [
+    "elevation",
+    "slope",
+    "precipitation",
+    "soil_clay",
+    "soil_sand",
+    "peatland",
+    "distance_road",
+    "distance_river",
+    "distance_settlement"
+  ],
+  "window": 15,
+  "head": "flatten",
+  "train_per_class": 3000,
+  "val_samples": 3000,
+  "test_samples": 3000,
+  "epochs": 60,
+  "patience": 10,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "dropout": 0.3,
+  "augmentation": true,
+  "high_precision_targets": [
+    0.8,
+    0.75,
+    0.7,
+    0.65,
+    0.6
+  ],
+  "min_recall_high": 0.2
+}

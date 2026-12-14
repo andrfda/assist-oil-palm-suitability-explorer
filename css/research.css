@@ -1,0 +1,173 @@
+/* Research overview: shared brand tokens defined in global.css. */
+.research-overview {
+  color: var(--ink);
+  background: var(--paper);
+  padding: clamp(54px, 7vw, 108px) var(--page-gutter) clamp(64px, 7vw, 110px);
+}
+.research-container { max-width: 1380px; margin: 0 auto; }
+.research-heading {
+  padding-bottom: clamp(28px, 4vw, 54px);
+  border-bottom: 1px solid #d7ddda;
+  max-width: 100%;
+}
+.research-eyebrow {
+  margin: 0 0 20px; display: flex; align-items: center; gap: 12px;
+  color: var(--lavender); font-weight: 700; font-size: .81rem; letter-spacing: .15em;
+}
+.research-eyebrow span { height: 3px; width: 34px; background: var(--aqua); }
+.research-heading h2 {
+  margin: 0;
+  max-width: 1120px;
+  font-size: clamp(1.65rem, 3.2vw, 3.05rem); font-weight: 700; line-height: 1.2; letter-spacing: -.042em;
+}
+.research-overview h3 { font-size: clamp(1.55rem, 2.55vw, 2.35rem); margin: 0; line-height: 1.2; letter-spacing: -.035em; font-weight: 700; }
+.research-background {
+  display: grid;
+  grid-template-columns: minmax(175px, .8fr) minmax(0, 3.2fr);
+  gap: clamp(26px, 5vw, 76px);
+  padding: clamp(34px, 4.5vw, 62px) 0 clamp(40px, 5vw, 76px);
+}
+.research-side-heading { align-self: start; }
+.research-rule { width: 64px; height: 4px; margin-top: 18px; background: var(--aqua); }
+.research-narrative p { margin: 0; font-size: 1.025rem; line-height: 1.9; color: #405452; letter-spacing: -.005em; }
+.research-narrative strong { color: #263f3e; font-weight: 700; }
+.research-narrative p + p { padding-top: 25px; margin-top: 25px; border-top: 1px solid #d9dfdc; }
+.research-objective {
+  border-radius: 16px; background: #264143; color: white;
+  display: grid; grid-template-columns: clamp(125px, 14vw, 190px) minmax(0, 1fr);
+  gap: clamp(25px, 4.8vw, 70px); align-items: center;
+  padding: clamp(28px, 4vw, 58px); position: relative; overflow: hidden;
+}
+.objective-motif { align-self: center; }
+.objective-motif svg { display: block; width: 100%; height: auto; }
+.objective-text h3 { color: #b4e7d7; margin-bottom: 17px; }
+.objective-text p { margin: 0; max-width: 1000px; line-height: 1.85; font-size: 1rem; color: #f1f7f4; }
+.research-benefits { padding-top: clamp(50px, 6vw, 84px); }
+.research-benefits > h3 { margin-bottom: 26px; }
+.benefit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.benefit-card {
+  --accent: var(--aqua); --wash: #eef4ef;
+  display: grid; grid-template-columns: clamp(100px, 12vw, 150px) minmax(0, 1fr);
+  align-items: center; gap: 21px; position: relative; overflow: hidden; min-height: 225px;
+  border-radius: 12px; padding: 25px; border: 1px solid #dfe3df; background: var(--wash);
+}
+.benefit-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: var(--accent); }
+.benefit-academic { --accent: var(--sunshine); --wash: #fbf6e8; }
+.benefit-planning { --accent: var(--lavender); --wash: #f0eef4; }
+.benefit-environment { --accent: var(--aqua); --wash: #e9f3ee; }
+.benefit-technology { --accent: var(--dusty-rose); --wash: #f3eeeb; }
+.benefit-art svg { width: 100%; height: auto; display: block; }
+.benefit-content h4 { font-weight: 700; font-size: clamp(1.05rem, 1.4vw, 1.25rem); margin: 0 0 10px; line-height: 1.4; letter-spacing: -.02em; }
+.benefit-content p { font-size: .975rem; line-height: 1.77; color: #405452; margin: 0; }
+@media (max-width: 1080px) {
+  .benefit-card { grid-template-columns: 100px minmax(0, 1fr); gap: 15px; padding: 20px; }
+}
+@media (max-width: 800px) {
+  .research-background { grid-template-columns: 1fr; gap: 24px; }
+  .research-rule { margin-top: 12px; }
+  .research-heading h2 { letter-spacing: -.03em; }
+  .research-objective { grid-template-columns: 1fr; gap: 14px; }
+  .objective-motif { width: 98px; }
+  .benefit-grid { grid-template-columns: 1fr; }
+  .benefit-card { grid-template-columns: 118px minmax(0, 1fr); min-height: unset; }
+  .benefit-content p { font-size: 1rem; }
+}
+@media (max-width: 470px) {
+  .research-overview { padding-left: 22px; padding-right: 22px; }
+  .research-heading h2 { font-size: 1.55rem; }
+  .benefit-card { grid-template-columns: 1fr; gap: 14px; padding: 23px; }
+  .benefit-art { max-width: 112px; }
+}
+
+/* Soft UI surfaces, matching the Data & Variables page. */
+.research-overview {
+  --soft-surface:#f0eeea;
+  --soft-shadow:9px 12px 23px rgba(48,50,45,.13),-7px -7px 20px rgba(255,255,255,.8),0 3px 5px rgba(43,48,45,.07);
+  --inset-shadow:inset 3px 3px 7px rgba(49,60,54,.1),inset -3px -3px 7px rgba(255,255,255,.74);
+  background:var(--soft-surface);
+}
+.research-heading { border-color:#d4d6ce; }
+.research-eyebrow span,.research-rule {
+  border-radius:20px;
+  box-shadow:0 2px 3px #315b4940,inset 0 1px 0 #ffffff75;
+}
+.research-background {
+  grid-template-columns:minmax(175px,.8fr) minmax(0,3.2fr);
+  gap:clamp(26px,4.2vw,60px);
+}
+.research-side-heading {
+  padding:22px 20px;
+  border-radius:21px;
+  border:1px solid #ffffff66;
+  background:linear-gradient(145deg,#d4e8df,#b3d7ca);
+  box-shadow:0 5px 0 #a4bfb3,0 11px 19px #344d4327,inset 0 1px 1px #ffffffb0;
+}
+.research-side-heading h3 {font-size:clamp(1.25rem,2vw,1.9rem);color:#23483e;}
+.research-rule {height:4px;background:#6BBAA7;margin-top:16px;}
+.research-narrative {
+  padding:clamp(23px,3vw,42px);
+  border:1px solid #fcfbf7;
+  border-radius:25px;
+  background:linear-gradient(145deg,#fbfaf7,#f0eee9);
+  box-shadow:var(--soft-shadow);
+}
+.research-narrative p {color:#344a49;}
+.research-narrative p + p {border-top:1px solid #d8d9d2;}
+.research-objective {
+  border-radius:27px;
+  background:linear-gradient(145deg,#365459,#264143 62%,#25393e);
+  border:1px solid #536d6e;
+  box-shadow:0 8px 0 #20363a,0 20px 30px #263e4036,inset 0 1px 2px #ffffff35;
+  overflow:visible;
+}
+.objective-motif {
+  padding:clamp(9px,1.2vw,16px);
+  border-radius:25px;
+  background:linear-gradient(145deg,#3b6060,#2a484b);
+  border:1px solid #6BBAA759;
+  box-shadow:inset 0 1px 1px #ffffff28,0 5px 0 #1f3639,0 10px 16px #0c232857;
+}
+.objective-motif svg {filter:drop-shadow(0 3px 3px #162b2c73);}
+.objective-text h3 {color:#b4e7d7;}
+.objective-text p {color:#f1f7f4;}
+.research-benefits {padding-top:clamp(60px,7vw,96px);}
+.benefit-grid {gap:25px;}
+.benefit-card {
+  --tint:#e1eee7;--tint-end:#c9dfd5;--edge:#a6bbaf;
+  padding:clamp(21px,2.4vw,32px);
+  border-radius:25px;
+  border:1px solid rgba(255,255,255,.86);
+  background:linear-gradient(145deg,#faf9f6,var(--tint) 130%);
+  box-shadow:var(--soft-shadow);
+  align-items:center;
+  overflow:visible;
+}
+.benefit-card::before {content:none;}
+.benefit-academic {--tint:#fcf1d5;--tint-end:#efd19a;--edge:#d9bd80;}
+.benefit-planning {--tint:#eae4f3;--tint-end:#cfc6df;--edge:#b6aacb;}
+.benefit-environment {--tint:#e1eee7;--tint-end:#badacc;--edge:#a0c3b5;}
+.benefit-technology {--tint:#f0e7e3;--tint-end:#d9c7c4;--edge:#bba8a3;}
+.benefit-art {
+  padding:9px;
+  background:linear-gradient(145deg,var(--tint),var(--tint-end));
+  border:1px solid #ffffff80;
+  border-radius:23px;
+  box-shadow:0 5px 0 var(--edge),0 10px 14px #38443d24,inset 0 1px 2px #ffffffa0;
+}
+.benefit-art svg { filter:drop-shadow(0 2px 2px #26363820); }
+.benefit-content h4 {color:var(--ink);}
+.benefit-content p {color:#344a49;font-size:1rem;line-height:1.7;}
+@media(max-width:800px) {
+  .research-background{grid-template-columns:1fr;gap:24px;}
+  .research-side-heading{width:fit-content;padding:15px 22px;border-radius:17px;}
+  .research-side-heading h3{font-size:1.5rem;}
+  .research-rule{margin-top:10px;}
+  .objective-motif{width:110px;border-radius:19px;}
+  .benefit-grid{gap:20px;}
+}
+@media(max-width:470px){
+  .research-narrative{padding:21px;border-radius:20px;}
+  .research-objective{border-radius:20px;}
+  .benefit-card{border-radius:20px;gap:20px;padding:22px;}
+  .benefit-art{width:108px;border-radius:19px;}
+}

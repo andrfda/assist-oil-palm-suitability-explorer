@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#273c42" name="theme-color"/>
+<title>Methodology | Oil Palm Suitability Explorer</title>
+<link href="assets/images/mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/hero.css" rel="stylesheet"/>
+<link href="css/navigation.css" rel="stylesheet"/>
+<link href="css/prototype.css" rel="stylesheet"/>
+<link href="css/page-transitions.css" rel="stylesheet"/>
+<link href="css/soft-ui-refined.css" rel="stylesheet"/></head>
+<body class="content-page prototype-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header full-navigation">
+<div class="nav-container">
+<a aria-label="Oil Palm Suitability Explorer home" class="brand" href="index.html">
+<img alt="" height="47" src="assets/images/mark.svg" width="47"/>
+<span>Oil Palm <strong>Suitability Explorer</strong></span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" id="site-nav">
+<a href="index.html">Home</a>
+<a href="research.html">Research Overview</a>
+<a href="study-area.html">Study Area</a>
+<a href="variables.html">Data &amp; Variables</a>
+<a aria-current="page" href="methodology.html">Methodology</a>
+<a href="findings.html">Key Findings</a>
+<a href="about.html">About Us</a>
+<a class="nav-cta" href="webgis.html">Explore WebGIS</a>
+</nav>
+</div>
+</header>
+<main class="prototype-main" id="main" lang="id"><div class="prototype-container"><div class="draft-heading"><p class="eyebrow"><i></i>RESEARCH FRAMEWORK</p><h1>Methodology</h1><p>Alur pemodelan CNN dari data spasial hingga tiga output penelitian.</p></div><section class="intro-panel"><div><p class="eyebrow">RESEARCH APPROACH</p><h2>Spatial multi-criteria modeling</h2><p>Pendekatan kuantitatif berbasis supervised learning untuk mempelajari karakteristik biofisik dan aksesibilitas yang berkaitan dengan keberadaan perkebunan sawit eksisting. CNN berbasis patch menangkap konteks spasial di sekitar piksel pusat. Skor relatif tidak merupakan probabilitas konversi atau penilaian kelayakan agronomis.</p></div><div class="input-diagram"><div>8 indikator X <small>Biofisik &amp; aksesibilitas</small></div><span>＋</span><div>Label Y <small>Sawit / non-sawit</small></div><span>↓</span><div class="dark-node">2D-CNN <small>Skor 0–1</small></div></div></section><div class="section-head"><div><p class="eyebrow">PROCESS</p><h2>Nine stages of analysis</h2></div><p>Pilih tahapan untuk melihat detail.</p></div><div class="stage-grid"><button aria-pressed="true" class="stage-card tone-0" data-stage="0" type="button"><span class="stage-num">01</span><strong>Data Collection</strong><small>Pengumpulan data</small></button><button aria-pressed="false" class="stage-card tone-0" data-stage="1" type="button"><span class="stage-num">02</span><strong>Spatial Preprocessing</strong><small>Harmonisasi spasial</small></button><button aria-pressed="false" class="stage-card tone-0" data-stage="2" type="button"><span class="stage-num">03</span><strong>Dataset Preparation</strong><small>Penyiapan sampel</small></button><button aria-pressed="false" class="stage-card tone-1" data-stage="3" type="button"><span class="stage-num">04</span><strong>CNN Modeling</strong><small>Pembelajaran model</small></button><button aria-pressed="false" class="stage-card tone-1" data-stage="4" type="button"><span class="stage-num">05</span><strong>Similarity Mapping</strong><small>Pemetaan kemiripan</small></button><button aria-pressed="false" class="stage-card tone-1" data-stage="5" type="button"><span class="stage-num">06</span><strong>Feature Importance</strong><small>Kepentingan indikator</small></button><button aria-pressed="false" class="stage-card tone-2" data-stage="6" type="button"><span class="stage-num">07</span><strong>Potential Land Identification</strong><small>Identifikasi lahan non-sawit</small></button><button aria-pressed="false" class="stage-card tone-2" data-stage="7" type="button"><span class="stage-num">08</span><strong>Spatial Distribution &amp; Sensitivity</strong><small>Distribusi dan sensitivitas</small></button><button aria-pressed="false" class="stage-card tone-2" data-stage="8" type="button"><span class="stage-num">09</span><strong>WebGIS Visualization</strong><small>Visualisasi hasil</small></button></div><div aria-live="polite" class="soft-panel stage-detail" id="stage-detail"></div><div class="section-head"><div><p class="eyebrow">MODEL DESIGN</p><h2>2D-CNN architecture</h2></div></div><div class="architecture" id="architecture"></div><div class="soft-panel"><h3>Training configuration</h3><div class="table-scroll"><table id="training-config"></table></div></div><div class="page-actions"><a class="button button-primary" href="findings.html">Explore Key Findings →</a><a class="soft-link" href="webgis.html">Open WebGIS →</a></div></div></main>
+<footer class="site-footer"><span>Oil Palm Suitability Explorer</span></footer>
+<script defer="" src="js/navigation.js"></script>
+<script defer="" src="js/prototype-data.js"></script>
+<script defer="" src="js/prototype.js"></script>
+</body>
+</html>

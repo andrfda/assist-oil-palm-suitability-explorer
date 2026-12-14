@@ -1,0 +1,4 @@
+split,kandidat_non_sawit,kandidat_sawit
+train,15853528,4340441
+validation,3000200,811652
+test,2880206,784712

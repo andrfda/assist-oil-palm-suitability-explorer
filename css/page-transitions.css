@@ -1,0 +1,24 @@
+/* Subtle page-entry motion; keep navigation and WebGIS map stable. */
+@keyframes pageSlideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-content > *, .hero-meta,
+  .research-container > *, .study-container > *,
+  .variables-container > *, .prototype-container > *, .about-container > * {
+    animation: pageSlideIn 750ms cubic-bezier(.16,1,.3,1) backwards;
+  }
+  .hero-content > :nth-child(2), .research-container > :nth-child(2),
+  .study-container > :nth-child(2), .variables-container > :nth-child(2),
+  .prototype-container > :nth-child(2), .about-container > :nth-child(2) {animation-delay:100ms;}
+  .hero-content > :nth-child(3), .research-container > :nth-child(3),
+  .study-container > :nth-child(3), .variables-container > :nth-child(3),
+  .prototype-container > :nth-child(3), .about-container > :nth-child(3) {animation-delay:200ms;}
+  .hero-content > :nth-child(n+4), .hero-meta, .research-container > :nth-child(n+4),
+  .study-container > :nth-child(n+4), .variables-container > :nth-child(n+4),
+  .prototype-container > :nth-child(n+4), .about-container > :nth-child(n+4) {animation-delay:300ms;}
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

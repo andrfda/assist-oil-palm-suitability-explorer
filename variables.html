@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#273c42" name="theme-color"/>
+<title>Data &amp; Variables | Oil Palm Suitability Explorer</title>
+<link href="assets/images/mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/hero.css" rel="stylesheet"/>
+<link href="css/navigation.css" rel="stylesheet"/>
+<link href="css/variables.css" rel="stylesheet"/>
+<link href="css/page-transitions.css" rel="stylesheet"/>
+<link href="css/soft-ui-refined.css" rel="stylesheet"/></head>
+<body class="content-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header full-navigation">
+<div class="nav-container">
+<a aria-label="Oil Palm Suitability Explorer home" class="brand" href="index.html">
+<img alt="" height="47" src="assets/images/mark.svg" width="47"/>
+<span>Oil Palm <strong>Suitability Explorer</strong></span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" id="site-nav">
+<a href="index.html">Home</a>
+<a href="research.html">Research Overview</a>
+<a href="study-area.html">Study Area</a>
+<a aria-current="page" href="variables.html">Data &amp; Variables</a>
+<a href="methodology.html">Methodology</a>
+<a href="findings.html">Key Findings</a>
+<a href="about.html">About Us</a>
+<a class="nav-cta" href="webgis.html">Explore WebGIS</a>
+</nav>
+</div>
+</header>
+<main class="variables-main" id="main" lang="id">
+<div class="variables-container">
+<header class="variables-heading">
+<p class="variables-eyebrow" lang="en"><span></span> DATA &amp; VARIABLES</p>
+<h1 lang="en">Spatial Data &amp; Research Variables</h1>
+<p>Variabel terikat dan indikator variabel bebas yang digunakan dalam pemodelan kesesuaian relatif lahan perkebunan kelapa sawit di Kabupaten Ketapang.</p>
+<div class="variables-summary">
+<div><strong>1</strong><span>Variabel terikat (Y)</span></div>
+<div><strong>4</strong><span>Kelompok variabel bebas</span></div>
+<div><strong>8</strong><span>Indikator (X1–X8)</span></div>
+<div><strong>30 m</strong><span>Resolusi analisis</span></div>
+</div>
+</header>
+<section aria-labelledby="dependent-heading" class="dependent-section" id="dependent-variable">
+<div class="section-heading"><p class="variables-eyebrow" lang="en"><span></span> DEPENDENT VARIABLE</p><h2 id="dependent-heading">Variabel terikat (Y)</h2></div>
+<article class="dependent-card">
+<div class="dependent-details">
+<div class="criterion-title"><span class="criterion-code">Y</span><h3>Keberadaan perkebunan kelapa sawit</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Keberadaan perkebunan kelapa sawit pada setiap piksel berukuran 30 × 30 m, dengan nilai 1 untuk sawit dan nilai 0 untuk non-sawit. Kode 35 = sawit; kode 33 = air. Piksel badan air dan NoData dikeluarkan dari sampel.</p></div>
+<div class="classification"><h4>Klasifikasi</h4><div class="classification-legend"><span><i class="legend-swatch sawit"></i>Sawit (1)</span><span><i class="legend-swatch nonsawit"></i>Non-sawit (0)</span></div></div>
+</div>
+<figure class="raster-figure">
+<div aria-hidden="true" class="raster-grid"><span class="nonsawit"></span><span class="nonsawit"></span><span class="sawit"></span><span class="sawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="sawit"></span><span class="sawit"></span><span class="sawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="sawit"></span><span class="sawit"></span><span class="sawit"></span><span class="sawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="sawit"></span><span class="sawit"></span><span class="sawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="sawit"></span><span class="sawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="sawit"></span><span class="sawit"></span><span class="nonsawit"></span><span class="nonsawit"></span><span class="nonsawit"></span></div>
+<figcaption>Ilustrasi label biner per piksel · bukan peta aktual</figcaption>
+</figure>
+<dl class="criterion-meta dependent-meta"><div><dt>Sumber data</dt><dd>MapBiomas Indonesia Koleksi 5</dd></div><div><dt>Tahun data</dt><dd>2025</dd></div><div><dt>Resolusi</dt><dd>30 × 30 m</dd></div></dl>
+</article>
+</section>
+<section aria-labelledby="independent-heading" class="independent-section" id="independent-variables">
+<div class="section-heading"><p class="variables-eyebrow" lang="en"><span></span> INDEPENDENT VARIABLES</p><h2 id="independent-heading">Variabel bebas (X)</h2><p>Delapan indikator spasial dikelompokkan berdasarkan faktor biofisik dan aksesibilitas.</p></div>
+<nav aria-label="Kelompok variabel bebas" class="criteria-jump"><a href="#topography">Topografi</a><a href="#climate">Iklim</a><a href="#soil">Kondisi tanah</a><a href="#access">Aksesibilitas</a></nav>
+<section aria-labelledby="heading-topography" class="criteria-group category-topography" id="topography">
+<div class="category-header"><div class="category-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 26 24"><path d="m3 18 7-12 5 8 3-5 7 9H3Z"></path><path d="m8 9 2 3 2-2"></path></svg></div><div><p lang="en">Topography</p><h2 id="heading-topography">Topografi</h2></div><span class="category-count">2 indikator</span></div>
+<div class="criteria-grid"><article class="criterion-card" id="x1">
+<div class="criterion-title"><span class="criterion-code">X1</span><h3>Elevasi</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Ketinggian permukaan tanah terhadap muka laut rata-rata pada setiap piksel.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: meter di atas permukaan laut (m dpl).</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>FABDEM V1-2.</dd></div><div><dt>Tahun data</dt><dd>Belum ditetapkan</dd></div><div><dt>Resolusi spasial</dt><dd>30 m</dd></div></dl>
+</article><article class="criterion-card" id="x2">
+<div class="criterion-title"><span class="criterion-code">X2</span><h3>Kemiringan lereng</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Tingkat kecuraman permukaan lahan yang dihitung dari data elevasi (X1) menggunakan algoritma Horn dengan jendela 3 × 3 piksel.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: persen (%).</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>Turunan data DEM (X1).</dd></div><div><dt>Tahun data</dt><dd>Mengikuti data DEM</dd></div><div><dt>Resolusi spasial</dt><dd>30 × 30 m (raster analisis)</dd></div></dl>
+</article></div>
+</section><section aria-labelledby="heading-climate" class="criteria-group category-climate" id="climate">
+<div class="category-header"><div class="category-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 26 24"><path d="M6 14a4 4 0 0 1 0-8 6 6 0 0 1 11 1 3.5 3.5 0 1 1 1 7H6Z"></path><path d="m8 17-2 4m7-4-2 4m7-4-2 4"></path></svg></div><div><p lang="en">Climate</p><h2 id="heading-climate">Iklim</h2></div><span class="category-count">1 indikator</span></div>
+<div class="criteria-grid"><article class="criterion-card" id="x3">
+<div class="criterion-title"><span class="criterion-code">X3</span><h3>Curah hujan</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Rata-rata jumlah curah hujan tahunan selama periode 1995–2024, dihitung dari penjumlahan curah hujan bulanan setiap tahun.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: mm/tahun.</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>CHIRPS v2.0, data bulanan.</dd></div><div><dt>Tahun data</dt><dd>1995–2024</dd></div><div><dt>Resolusi spasial</dt><dd>0,05° (±5,5 km); dirasterkan ke grid 30 m</dd></div></dl>
+</article></div>
+</section><section aria-labelledby="heading-soil" class="criteria-group category-soil" id="soil">
+<div class="category-header"><div class="category-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 26 24"><path d="m3 8 9-5 9 5-9 5-9-5Z"></path><path d="m3 12 9 5 9-5M3 16l9 5 9-5"></path></svg></div><div><p lang="en">Soil Conditions</p><h2 id="heading-soil">Kondisi tanah</h2></div><span class="category-count">2 indikator</span></div>
+<div class="criteria-grid"><article class="criterion-card" id="x4">
+<div class="criterion-title"><span class="criterion-code">X4</span><h3>Tekstur tanah</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Persentase fraksi liat (X4a) dan fraksi pasir (X4b) berdasarkan rata-rata tertimbang pada kedalaman tanah 0–30 cm.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: persen (%); dua kanal raster.</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>SoilGrids 2.0.</dd></div><div><dt>Tahun data</dt><dd>Belum ditetapkan</dd></div><div><dt>Resolusi spasial</dt><dd>250 m; diselaraskan ke grid 30 m</dd></div></dl>
+</article><article class="criterion-card" id="x5">
+<div class="criterion-title"><span class="criterion-code">X5</span><h3>Lahan gambut</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Klasifikasi lahan berdasarkan keberadaan dan ketebalan lapisan gambut.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>0 = non-gambut; 1 = dangkal (50–100 cm); 2 = sedang (100–200 cm); 3 = dalam (200–300 cm); 4 = sangat dalam (&gt;300 cm).</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>CIFOR Peat Depth V2 (Gumbricht dkk., 2017).</dd></div><div><dt>Tahun data</dt><dd>Belum ditetapkan</dd></div><div><dt>Resolusi spasial</dt><dd>Raster analisis 30 m</dd></div></dl>
+</article></div>
+</section><section aria-labelledby="heading-access" class="criteria-group category-access" id="access">
+<div class="category-header"><div class="category-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 26 24"><circle cx="5" cy="6" r="3"></circle><circle cx="19" cy="18" r="3"></circle><path d="M8 6h8a4 4 0 1 1 0 8H8a3 3 0 0 0 0 6h8"></path></svg></div><div><p lang="en">Accessibility</p><h2 id="heading-access">Aksesibilitas</h2></div><span class="category-count">3 indikator</span></div>
+<div class="criteria-grid"><article class="criterion-card" id="x6">
+<div class="criterion-title"><span class="criterion-code">X6</span><h3>Jarak ke jalan</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Jarak Euclidean dari pusat piksel ke jaringan jalan umum terdekat, tidak termasuk jalan servis dan jalan informal perkebunan (track).</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: kilometer (km).</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>OpenStreetMap.</dd></div><div><dt>Tahun data</dt><dd>Belum ditetapkan</dd></div><div><dt>Resolusi spasial</dt><dd>Vektor; raster analisis 30 × 30 m</dd></div></dl>
+</article><article class="criterion-card" id="x7">
+<div class="criterion-title"><span class="criterion-code">X7</span><h3>Jarak ke sungai</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Jarak Euclidean dari pusat piksel ke sungai alami terdekat, tidak termasuk kanal, parit, dan saluran drainase.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: kilometer (km).</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>OpenStreetMap.</dd></div><div><dt>Tahun data</dt><dd>Belum ditetapkan</dd></div><div><dt>Resolusi spasial</dt><dd>Vektor; raster analisis 30 × 30 m</dd></div></dl>
+</article><article class="criterion-card" id="x8">
+<div class="criterion-title"><span class="criterion-code">X8</span><h3>Jarak ke pusat permukiman</h3></div>
+<div class="criterion-definition"><h4>Definisi operasional</h4><p>Jarak Euclidean dari pusat piksel ke titik permukiman village, town atau city terdekat.</p></div>
+<div class="criterion-measure"><h4>Klasifikasi / satuan</h4><p>Satuan: kilometer (km).</p></div>
+<dl class="criterion-meta"><div><dt>Sumber data</dt><dd>OpenStreetMap.</dd></div><div><dt>Tahun data</dt><dd>Belum ditetapkan</dd></div><div><dt>Resolusi spasial</dt><dd>Vektor; raster analisis 30 × 30 m</dd></div></dl>
+</article></div>
+</section>
+
+</section>
+</div>
+</main>
+<footer class="site-footer"><span>Oil Palm Suitability Explorer</span></footer>
+<script defer="" src="js/navigation.js"></script>
+</body>
+</html>

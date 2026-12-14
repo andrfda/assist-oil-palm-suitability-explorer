@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#273c42" name="theme-color"/>
+<title>Research Overview | Oil Palm Suitability Explorer</title>
+<link href="assets/images/mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/hero.css" rel="stylesheet"/>
+<link href="css/navigation.css" rel="stylesheet"/>
+<link href="css/research.css" rel="stylesheet"/>
+<link href="css/page-transitions.css" rel="stylesheet"/>
+<link href="css/soft-ui-refined.css" rel="stylesheet"/></head>
+<body class="content-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header full-navigation">
+<div class="nav-container">
+<a aria-label="Oil Palm Suitability Explorer home" class="brand" href="index.html">
+<img alt="" height="47" src="assets/images/mark.svg" width="47"/>
+<span>Oil Palm <strong>Suitability Explorer</strong></span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" id="site-nav">
+<a href="index.html">Home</a>
+<a aria-current="page" href="research.html">Research Overview</a>
+<a href="study-area.html">Study Area</a>
+<a href="variables.html">Data &amp; Variables</a>
+<a href="methodology.html">Methodology</a>
+<a href="findings.html">Key Findings</a>
+<a href="about.html">About Us</a>
+<a class="nav-cta" href="webgis.html">Explore WebGIS</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section aria-labelledby="research-title" class="research-overview" id="research" lang="id">
+<div class="research-container">
+<header class="research-heading">
+<p class="research-eyebrow" lang="en"><span></span> RESEARCH OVERVIEW</p>
+<h2 id="research-title">Pemodelan Kesesuaian Lahan Perkebunan Kelapa Sawit Menggunakan Convolutional Neural Network (CNN) di Kabupaten Ketapang 2025</h2>
+</header>
+<div aria-labelledby="background-title" class="research-background">
+<div class="research-side-heading">
+<h3 id="background-title">Latar Belakang</h3>
+<div aria-hidden="true" class="research-rule"></div>
+</div>
+<div class="research-narrative">
+<p>Kelapa sawit merupakan salah satu komoditas perkebunan strategis di Indonesia yang berperan dalam mendukung aktivitas perekonomian, perdagangan, dan pengembangan wilayah. Berdasarkan data Badan Pusat Statistik (BPS), luas areal perkebunan kelapa sawit di Indonesia mencapai <strong>16,01 juta hektare</strong> pada tahun 2024. Kabupaten Ketapang menjadi salah satu sentra pengembangan perkebunan kelapa sawit dengan luas areal mencapai <strong>683,32 ribu hektare</strong> pada tahun 2025, atau sekitar <strong>31,3%</strong> dari total luas perkebunan kelapa sawit di Kalimantan Barat. Besarnya luasan tersebut menempatkan Kabupaten Ketapang sebagai kabupaten dengan areal perkebunan kelapa sawit terluas di provinsi tersebut.</p>
+<p>Di samping kontribusinya terhadap perekonomian wilayah, pengembangan perkebunan kelapa sawit berpotensi meningkatkan tekanan terhadap lingkungan melalui alih fungsi lahan, deforestasi, degradasi ekosistem gambut, dan peningkatan emisi karbon. Penelitian Carlson et al. (2012) di wilayah studi Ketapang menunjukkan bahwa ekspansi perkebunan kelapa sawit berkontribusi terhadap <strong>27% deforestasi</strong> dan <strong>40% deforestasi pada lahan gambut</strong> selama periode 2007–2008. Persebaran perkebunan kelapa sawit tidak hanya berkaitan dengan karakteristik biofisik lahan, tetapi juga dipengaruhi oleh faktor aksesibilitas, seperti kedekatan dengan jaringan jalan dan pabrik pengolahan kelapa sawit (Zhao et al., 2022). Jarak ke pabrik kelapa sawit tidak digunakan sebagai input model CNN. Kondisi tersebut menunjukkan pentingnya identifikasi karakteristik spasial lahan yang berpotensi mengalami tekanan ekspansi perkebunan sebagai dasar pengendalian pemanfaatan ruang.</p>
+<p>Berdasarkan permasalahan tersebut, diperlukan pendekatan pemodelan spasial yang mampu mengintegrasikan berbagai karakteristik lahan dalam mengidentifikasi kesesuaian relatif perkebunan kelapa sawit. Metode Convolutional Neural Network (CNN) dipilih karena memiliki kemampuan mempelajari pola spasial, hubungan nonlinier antarvariabel, serta karakteristik lingkungan di sekitar suatu lokasi melalui data raster multikriteria. Penelitian ini mengintegrasikan faktor topografi, iklim, kondisi tanah, dan aksesibilitas dengan keberadaan perkebunan kelapa sawit eksisting sebagai label pembelajaran model. Hasil pemodelan digunakan untuk memetakan skor kemiripan terhadap sawit eksisting, mengidentifikasi kontribusi relatif indikator, serta mengidentifikasi lahan non-sawit dengan skor tinggi. Hasil analisis selanjutnya disajikan melalui WebGIS interaktif sebagai informasi pendukung pemantauan penggunaan lahan dan perencanaan wilayah berkelanjutan di Kabupaten Ketapang.</p>
+</div>
+</div>
+<section aria-labelledby="objective-title" class="research-objective">
+<div aria-hidden="true" class="objective-motif">
+<svg fill="none" viewbox="0 0 164 164">
+<circle cx="82" cy="82" r="71" stroke="#6BBAA7" stroke-dasharray="4 7" stroke-opacity=".45" stroke-width="1.2"></circle>
+<circle cx="82" cy="82" r="55" stroke="#6BBAA7" stroke-width="1.6"></circle>
+<circle cx="82" cy="82" r="36" stroke="#B4E7D7" stroke-width="1.6"></circle>
+<circle cx="82" cy="82" fill="#FBA100" r="16"></circle>
+<path d="M82 5v25m0 104v25M5 82h25m104 0h25" stroke="#B4E7D7" stroke-linecap="round" stroke-width="1.6"></path>
+<path d="m93 71 41-41m-12 1 13-1-1 13" stroke="#FBA100" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"></path>
+</svg>
+</div>
+<div class="objective-text">
+<h3 id="objective-title">Tujuan Penelitian</h3>
+<p>Penelitian ini bertujuan untuk memodelkan kesesuaian relatif lahan perkebunan kelapa sawit di Kabupaten Ketapang menggunakan metode Convolutional Neural Network (CNN) berbasis multikriteria spasial guna memetakan distribusi kemiripan karakteristik lahan dengan sawit eksisting, mengidentifikasi kontribusi relatif kriteria, serta mengidentifikasi persebaran lahan non-sawit dengan kemiripan tinggi sebagai informasi awal bagi perencanaan wilayah.</p>
+</div>
+</section>
+<section aria-labelledby="benefits-title" class="research-benefits">
+<h3 id="benefits-title">Manfaat Penelitian</h3>
+<div class="benefit-grid">
+<article class="benefit-card benefit-academic">
+<div aria-hidden="true" class="benefit-art">
+<svg fill="none" viewbox="0 0 148 132">
+<circle cx="74" cy="66" fill="#FBA100" fill-opacity=".2" r="55"></circle><circle cx="74" cy="66" r="42" stroke="#FBA100" stroke-width="1.4"></circle><path d="M19 67h110M74 11v110" stroke="#FBA100" stroke-dasharray="3 5" stroke-opacity=".5"></path>
+<path d="M48 47c10-4 19-3 26 4 7-7 16-8 26-4v43c-11-4-20-2-26 5-6-7-15-9-26-5V47Z" fill="#F6F4F1" stroke="#273C42" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M74 51v44M55 60c5-1 9 0 13 3m-13 9c5-1 9 0 13 3m12-12c4-3 8-4 13-3m-13 15c4-3 8-4 13-3" stroke="#273C42" stroke-linecap="round" stroke-width="2"></path>
+<circle cx="31" cy="27" fill="#FBA100" r="5"></circle><circle cx="117" cy="106" fill="#FBA100" r="5"></circle>
+</svg>
+</div>
+<div class="benefit-content">
+<h4>Manfaat Akademis</h4>
+<p>Memberikan kontribusi terhadap pengembangan metode pemodelan spasial berbasis <em>deep learning</em>, khususnya penerapan CNN dalam analisis kesesuaian lahan dengan mengintegrasikan karakteristik biofisik dan aksesibilitas.</p>
+</div>
+</article>
+<article class="benefit-card benefit-planning">
+<div aria-hidden="true" class="benefit-art">
+<svg fill="none" viewbox="0 0 148 132">
+<rect fill="#6C648B" fill-opacity=".18" height="112" rx="24" transform="rotate(6 74 66)" width="112" x="18" y="10"></rect>
+<path d="M26 41 57 30 88 41l33-11v61l-33 11-31-11-31 11V41Z" fill="#F6F4F1" stroke="#6C648B" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M57 30v61m31-50v61M28 76l29-15 31 13 31-15" stroke="#6C648B" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="1.5"></path>
+<path d="M90 61c0 11-16 25-16 25S58 72 58 61a16 16 0 1 1 32 0Z" fill="#6C648B" stroke="#273C42" stroke-width="1.5"></path><circle cx="74" cy="61" fill="#F6F4F1" r="5"></circle>
+<path d="M20 19h15m-7-7v14M124 106h12m-6-6v12" stroke="#6C648B" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="benefit-content">
+<h4>Manfaat Perencanaan Wilayah</h4>
+<p>Menyediakan informasi spasial pendukung dalam mengidentifikasi wilayah prioritas pemantauan, pengendalian perubahan penggunaan lahan, dan perumusan arahan pemanfaatan ruang.</p>
+</div>
+</article>
+<article class="benefit-card benefit-environment">
+<div aria-hidden="true" class="benefit-art">
+<svg fill="none" viewbox="0 0 148 132">
+<path d="M72 11c27 0 54 16 55 46 1 31-21 62-53 63-33 1-55-20-55-51 0-32 22-58 53-58Z" fill="#6BBAA7" fill-opacity=".25"></path>
+<path d="M29 94c30-17 59-20 93-3M26 104c32-18 65-20 98-3" stroke="#6BBAA7" stroke-linecap="round" stroke-width="2"></path>
+<path d="M69 94V49m0 28L51 59m18 13 18-19" stroke="#273C42" stroke-linecap="round" stroke-width="2.7"></path>
+<path d="M69 32c-19-13-35 6-30 19-16 11-9 35 12 33 6 12 25 10 30-2 16 5 32-5 29-20-1-8-7-13-14-15 0-17-15-27-27-15Z" fill="#6BBAA7" stroke="#273C42" stroke-linejoin="round" stroke-width="2.3"></path>
+<path d="M69 93V44m0 31 16-19m-16 11-15-15" stroke="#273C42" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M112 29c8 1 12 6 13 14-8 0-13-5-13-14Z" fill="#6BBAA7"></path>
+</svg>
+</div>
+<div class="benefit-content">
+<h4>Manfaat Lingkungan</h4>
+<p>Menyediakan informasi awal untuk memprioritaskan pemantauan perubahan penggunaan lahan dan kajian lingkungan lebih lanjut. Skor model tidak menetapkan kelayakan agronomis atau legalitas pengembangan perkebunan.</p>
+</div>
+</article>
+<article class="benefit-card benefit-technology">
+<div aria-hidden="true" class="benefit-art">
+<svg fill="none" viewbox="0 0 148 132">
+<path d="M74 8 136 66l-62 58L12 66 74 8Z" fill="#B6A19E" fill-opacity=".25"></path>
+<path d="M74 23 121 66l-47 43-47-43 47-43Z" stroke="#B6A19E" stroke-dasharray="4 6" stroke-width="1.5"></path>
+<rect fill="#F6F4F1" height="55" rx="5" stroke="#273C42" stroke-width="2.5" width="78" x="35" y="35"></rect>
+<path d="M35 79h78M62 90v9m24-9v9M53 101h42" stroke="#273C42" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="m43 49 19-6 19 7 23-7v28l-23 6-19-7-19 6V49Z" fill="#B6A19E" fill-opacity=".45" stroke="#6C648B" stroke-linejoin="round" stroke-width="1.6"></path>
+<path d="M62 43v27m19-20v27" stroke="#6C648B" stroke-width="1.6"></path>
+<circle cx="88" cy="64" fill="#6BBAA7" r="7" stroke="#273C42" stroke-width="1.3"></circle>
+<circle cx="22" cy="66" fill="#B6A19E" r="4"></circle><circle cx="126" cy="66" fill="#B6A19E" r="4"></circle>
+</svg>
+</div>
+<div class="benefit-content">
+<h4>Manfaat Praktis dan Teknologis</h4>
+<p>Mempermudah akses, eksplorasi, dan interpretasi informasi spasial bagi pemerintah, akademisi, serta pemangku kepentingan melalui platform WebGIS yang informatif dan interaktif.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+</section>
+</main>
+<footer class="site-footer"><span>Oil Palm Suitability Explorer</span></footer>
+<script defer="" src="js/navigation.js"></script>
+</body>
+</html>

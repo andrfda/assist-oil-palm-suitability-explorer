@@ -1,0 +1,55 @@
+.study-page{--surface:#f0eeea;--raised:9px 12px 23px #30322d20,-7px -7px 20px #ffffffcc,0 3px 5px #2b302d12;background:var(--surface);padding:clamp(44px,5.4vw,82px) var(--page-gutter) clamp(55px,6vw,90px)}
+.study-container{max-width:1380px;margin:0 auto}
+.study-header{padding-bottom:30px;border-bottom:1px solid #d4d6ce}
+.study-eyebrow,.panel-kicker{font-size:.76rem;color:var(--lavender);font-weight:700;letter-spacing:.14em;margin:0 0 12px}
+.study-eyebrow{display:flex;align-items:center;gap:12px}
+.study-eyebrow span{display:inline-block;width:34px;height:4px;background:var(--aqua);border-radius:12px;box-shadow:0 2px 3px #315b4940,inset 0 1px 0 #ffffff75}
+.study-header h1{font-size:clamp(2rem,4.4vw,3.65rem);line-height:1.15;letter-spacing:-.045em;margin:0 0 18px}
+.study-context{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.location-pill,.year-pill{display:inline-flex;align-items:center;gap:7px;font-size:.875rem;font-weight:600;padding:8px 13px;border-radius:100px}
+.location-pill{background:linear-gradient(145deg,#eff8f3,#d6e7df);color:#2f6053;box-shadow:0 3px 8px #40584b18,inset 0 1px 1px #fff}
+.location-pill svg{width:18px;height:18px}
+.year-pill{background:#e4e0e9;color:#5c5579}
+.study-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:30px 0 35px}
+.study-stat{--tint:#d9eee5;--tint2:#bcd9cb;--edge:#a4c3b4;--fg:#244b41;display:flex;flex-direction:column;gap:13px;padding:20px 18px 22px;border-radius:21px;background:linear-gradient(145deg,#fbfaf7,var(--tint));border:1px solid #ffffffb0;box-shadow:var(--raised);min-width:0}
+.stat-lavender{--tint:#e7e2f2;--tint2:#cfc6df;--edge:#b6aacb;--fg:#514669}
+.stat-rose{--tint:#efe4e0;--tint2:#d9c7c4;--edge:#baa6a1;--fg:#58423d}
+.stat-sunshine{--tint:#fff0cd;--tint2:#f2d094;--edge:#d8b979;--fg:#614719}
+.stat-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:var(--fg);background:linear-gradient(145deg,var(--tint),var(--tint2));box-shadow:0 4px 0 var(--edge),0 7px 10px #414e4320,inset 0 1px 1px #fff9}
+.stat-icon svg{width:27px;height:27px}
+.study-stat h2{font-size:.84rem;color:var(--fg);font-weight:600;line-height:1.4;margin:0 0 6px}
+.stat-value{font-size:clamp(1.2rem,1.92vw,1.85rem);font-weight:800;letter-spacing:-.04em;line-height:1.15;color:var(--fg);margin:0 0 7px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.stat-value small{font-size:.78rem;letter-spacing:0;font-weight:650;white-space:nowrap}
+.stat-detail{font-size:.76rem;line-height:1.45;color:#435653;margin:0}
+.study-content{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(0,1fr);align-items:start;gap:25px}
+.study-panel{background:linear-gradient(145deg,#fbfaf7,#f1eee8);border:1px solid #fff9;border-radius:26px;padding:clamp(20px,2vw,30px);box-shadow:var(--raised);min-width:0}
+.panel-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:19px}
+.panel-kicker{font-size:.7rem;margin:0 0 5px}
+.panel-heading h2{font-size:clamp(1.35rem,2.15vw,2rem);line-height:1.2;letter-spacing:-.035em;margin:0}
+.map-reset{display:inline-flex;justify-content:center;align-items:center;gap:7px;border:1px solid #adc6ba;border-radius:100px;background:linear-gradient(145deg,#ecf6ef,#cfe3d9);color:#315c50;padding:9px 12px;box-shadow:0 3px 0 #adc6ba,0 5px 9px #2d48391f;font-weight:700;font-size:.77rem;cursor:pointer;white-space:nowrap}
+.map-reset:hover{background:#c6e7db}
+.map-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(145px,.75fr);gap:15px;align-items:start}
+.map-figure{margin:0;min-width:0}
+.map-frame{border:1px solid #dae2db;background:#e8efed;border-radius:19px;overflow:hidden;box-shadow:inset 2px 2px 7px #324b4220}
+.ketapang-map{display:block;width:100%;height:auto;max-height:760px}
+.map-legend h3{font-size:1rem;margin:0 0 5px;line-height:1.3}
+.map-tip{font-size:.73rem;color:#586c67;line-height:1.45;margin:0 0 8px}
+.map-selection{display:flex;align-items:center;min-height:44px;border-radius:10px;font-size:.75rem;font-weight:700;padding:8px 9px;background:#e4ece6;color:#31574c;box-shadow:inset 2px 2px 5px #334d421d,inset -2px -2px 5px #fff9;margin:0 0 10px;line-height:1.4}
+.district-list{display:grid;gap:4px}
+.district-button{display:flex;text-align:left;align-items:center;gap:7px;border:1px solid transparent;border-radius:8px;background:transparent;color:#344a49;font:600 .76rem/1.25 var(--font);padding:3px 4px;cursor:pointer;min-height:26px;min-width:0}
+.district-button:hover,.district-button.active{background:#e5ebe4;border-color:#c7d3ca;box-shadow:0 2px 4px #3a4b4212;color:#203b34}
+.district-key{background:var(--district-color);color:#253d39;border:1px solid #40545226;display:grid;place-items:center;border-radius:6px;font-size:.65rem;min-width:24px;min-height:20px}
+.map-reset{width:100%;margin-top:12px}
+.profile-narrative p{font-size:1rem;line-height:1.85;color:#344a49;margin:0}
+.profile-narrative p+p{margin-top:21px;padding-top:21px;border-top:1px solid #d8d9d2}
+.profile-narrative strong{color:#284b42}
+.profile-narrative sup{font-size:.7em;color:#6c648b;font-weight:700;white-space:nowrap}
+.sources-panel{margin-top:27px}
+.sources-panel ol{font-size:.875rem;line-height:1.7;color:#435653;padding-left:22px;margin:0}
+.sources-panel li+li{margin-top:7px}
+.sources-panel a{text-decoration:underline;text-decoration-color:#6bbaa7;text-underline-offset:3px}
+.sources-panel a:hover{color:#315f50}
+.source-note{margin:16px 0 0;font-size:.82rem;color:#65736d;border-top:1px solid #d8d9d2;padding-top:13px}
+@media(max-width:1150px){.study-content{grid-template-columns:1fr}.map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.map-figure{max-width:510px;width:100%;justify-self:center}.district-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.district-button{min-height:36px;font-size:.85rem}.map-tip,.map-selection{font-size:.85rem}.map-selection{min-height:40px}}
+@media(max-width:780px){.study-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.study-stat{padding:18px 15px}.stat-value{font-size:clamp(1.18rem,3.6vw,1.7rem)}.map-layout{grid-template-columns:1fr;gap:17px}.map-figure{max-width:430px}.district-list{grid-template-columns:repeat(2,minmax(0,1fr))}.study-panel{border-radius:20px}.study-page{padding-inline:20px}}
+@media(max-width:350px){.study-stats{grid-template-columns:1fr}.district-list{grid-template-columns:1fr}.study-panel{padding:16px}.panel-heading h2{font-size:1.25rem}}

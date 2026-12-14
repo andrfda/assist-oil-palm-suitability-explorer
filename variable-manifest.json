@@ -1,0 +1,658 @@
+[
+  {
+    "id": "x1",
+    "file": "elevation.tif",
+    "name": "Elevasi",
+    "unit": "m dpl",
+    "source": "FABDEM V1-2",
+    "metadata": "FABDEM V1-2, bilinear ke reference grid",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x1/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#e1f1ee",
+        "< 0 m dpl"
+      ],
+      [
+        "#b4d9c0",
+        "0 – <50 m dpl"
+      ],
+      [
+        "#83b895",
+        "50 – <100 m dpl"
+      ],
+      [
+        "#c2ac79",
+        "100 – <200 m dpl"
+      ],
+      [
+        "#956b47",
+        "200 – <400 m dpl"
+      ],
+      [
+        "#63402f",
+        "≥ 400 m dpl"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x2",
+    "file": "slope.tif",
+    "name": "Kemiringan lereng",
+    "unit": "%",
+    "source": "Turunan elevasi; Horn 3×3",
+    "metadata": "Horn 3x3 dari X1 di grid LAEA 30 m, satuan persen",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x2/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#fff4d4",
+        "< 8 %"
+      ],
+      [
+        "#eecb8b",
+        "8 – <15 %"
+      ],
+      [
+        "#dca05a",
+        "15 – <30 %"
+      ],
+      [
+        "#b96635",
+        "30 – <45 %"
+      ],
+      [
+        "#813c28",
+        "≥ 45 %"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x3",
+    "file": "precipitation.tif",
+    "name": "Curah hujan tahunan",
+    "unit": "mm/tahun",
+    "source": "CHIRPS v2.0 · 1995–2024",
+    "metadata": "CHIRPS v2.0 rerata 1995-2024, NaN pesisir diisi terdekat, bilinear",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x3/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#edf5fa",
+        "< 2500 mm/tahun"
+      ],
+      [
+        "#bbdceb",
+        "2500 – <3000 mm/tahun"
+      ],
+      [
+        "#7fb8d5",
+        "3000 – <3200 mm/tahun"
+      ],
+      [
+        "#3f82b3",
+        "3200 – <3400 mm/tahun"
+      ],
+      [
+        "#205080",
+        "≥ 3400 mm/tahun"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "dry",
+    "file": "dry_months.tif",
+    "name": "Bulan kering (tambahan; bukan input CNN v4)",
+    "unit": "bulan/tahun",
+    "source": "CHIRPS v2.0 · 1995–2024; bulan <100 mm",
+    "metadata": "CHIRPS v2.0 rerata bulan <100 mm 1995-2024 (opsional)",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/dry/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#fff4ce",
+        "< 0,75 bulan/tahun"
+      ],
+      [
+        "#f5d790",
+        "0,75 – <1 bulan/tahun"
+      ],
+      [
+        "#e1ad60",
+        "1 – <1,25 bulan/tahun"
+      ],
+      [
+        "#c07836",
+        "1,25 – <1,5 bulan/tahun"
+      ],
+      [
+        "#82451e",
+        "≥ 1,5 bulan/tahun"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x4a",
+    "file": "soil_clay.tif",
+    "name": "Fraksi liat",
+    "unit": "%",
+    "source": "SoilGrids 2.0 · 0–30 cm",
+    "metadata": "SoilGrids 2.0 rerata tertimbang 0-30 cm, bilinear",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x4a/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#f0eaf5",
+        "< 35 %"
+      ],
+      [
+        "#d0bde3",
+        "35 – <40 %"
+      ],
+      [
+        "#a88ac9",
+        "40 – <45 %"
+      ],
+      [
+        "#805ba6",
+        "45 – <50 %"
+      ],
+      [
+        "#533976",
+        "≥ 50 %"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x4b",
+    "file": "soil_sand.tif",
+    "name": "Fraksi pasir",
+    "unit": "%",
+    "source": "SoilGrids 2.0 · 0–30 cm",
+    "metadata": "SoilGrids 2.0 rerata tertimbang 0-30 cm, bilinear",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x4b/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#f8efd9",
+        "< 20 %"
+      ],
+      [
+        "#e8d6a8",
+        "20 – <25 %"
+      ],
+      [
+        "#d4b675",
+        "25 – <30 %"
+      ],
+      [
+        "#ae8849",
+        "30 – <35 %"
+      ],
+      [
+        "#805d2e",
+        "≥ 35 %"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x5",
+    "file": "peatland.tif",
+    "name": "Kelas gambut",
+    "unit": "kelas",
+    "source": "CIFOR Peat Depth V2 (Gumbricht dkk., 2017); pengganti peta Kementan",
+    "metadata": "CIFOR Peat Depth V2 (Gumbricht dkk. 2017), nearest, kelas 0-4; sumber cadangan pengganti peta Kementan",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x5/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#dcdad2",
+        "Kelas 0 · Non-gambut"
+      ],
+      [
+        "#d5b69a",
+        "Kelas 1 · Dangkal"
+      ],
+      [
+        "#b08767",
+        "Kelas 2 · Sedang"
+      ],
+      [
+        "#87583f",
+        "Kelas 3 · Dalam"
+      ],
+      [
+        "#563326",
+        "Kelas 4 · Sangat dalam"
+      ]
+    ],
+    "kind": "peat",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x6",
+    "file": "distance_road.tif",
+    "name": "Jarak jalan",
+    "unit": "km",
+    "source": "OpenStreetMap · jalan umum; Euclidean distance, buffer 50 km",
+    "metadata": "Jarak Euclidean (EDT) km, buffer 50 km; OSM highway in ['motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'motorway_link', 'trunk_link', 'primary_link', 'secondary_link', 'tertiary_link']",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x6/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#f2ebf7",
+        "< 2 km"
+      ],
+      [
+        "#d6c5e6",
+        "2 – <5 km"
+      ],
+      [
+        "#ad97cc",
+        "5 – <10 km"
+      ],
+      [
+        "#8065ac",
+        "10 – <20 km"
+      ],
+      [
+        "#4d387c",
+        "≥ 20 km"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x7",
+    "file": "distance_river.tif",
+    "name": "Jarak sungai",
+    "unit": "km",
+    "source": "OpenStreetMap · waterway=river; Euclidean distance, buffer 50 km",
+    "metadata": "Jarak Euclidean (EDT) km, buffer 50 km; OSM waterway in ['river']",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x7/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#eef9f8",
+        "< 1 km"
+      ],
+      [
+        "#b9dedf",
+        "1 – <3 km"
+      ],
+      [
+        "#80b9c1",
+        "3 – <5 km"
+      ],
+      [
+        "#3d8999",
+        "5 – <10 km"
+      ],
+      [
+        "#205365",
+        "≥ 10 km"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x9",
+    "file": "distance_mill.tif",
+    "name": "Jarak PKS",
+    "unit": "km",
+    "source": "Benedict dkk. · PKS aktif, berdiri ≤2025 (tag TIFF); Euclidean distance, buffer 50 km",
+    "metadata": "Jarak Euclidean (EDT) km, buffer 50 km; Benedict dkk. aktif, berdiri <= 2025",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x9/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#f3eaf1",
+        "< 5 km"
+      ],
+      [
+        "#d8bfd3",
+        "5 – <10 km"
+      ],
+      [
+        "#b48eac",
+        "10 – <20 km"
+      ],
+      [
+        "#905984",
+        "20 – <40 km"
+      ],
+      [
+        "#603554",
+        "≥ 40 km"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "x8",
+    "group": "Aksesibilitas",
+    "name": "X8 · Jarak permukiman",
+    "file": "distance_settlement.tif",
+    "source": "OpenStreetMap · village, town, city; jarak Euclidean, buffer 50 km",
+    "metadata": "Tag TIFF: Jarak Euclidean (EDT) km, buffer 50 km; OSM place in village, town, city.",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/x8/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#f5eefb",
+        "< 2 km"
+      ],
+      [
+        "#d9c9e8",
+        "2 – <5 km"
+      ],
+      [
+        "#b29acc",
+        "5 – <10 km"
+      ],
+      [
+        "#8668ae",
+        "10 – <20 km"
+      ],
+      [
+        "#523b79",
+        "≥ 20 km"
+      ]
+    ],
+    "kind": "classified-display",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816,
+    "unit": "km"
+  },
+  {
+    "id": "y",
+    "group": "Variabel target (Y)",
+    "name": "Y · Sawit eksisting 2025",
+    "file": "mapbiomas_c5_2025_LAEA_30m(1).tif",
+    "source": "MapBiomas C5 2025 · kode 35 = sawit",
+    "metadata": "Kode 35 = 1; kelas lain = 0 kecuali kode 33 (badan air) dan NoData. Mask menggunakan footprint raster X8.",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/y/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#1a9641",
+        "Sawit (1)"
+      ],
+      [
+        "#d8d4c8",
+        "Non-sawit (0)"
+      ]
+    ],
+    "kind": "binary",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  },
+  {
+    "id": "landcover",
+    "group": "Tutupan lahan",
+    "name": "Tutupan lahan MapBiomas 2025",
+    "file": "mapbiomas_c5_2025_LAEA_30m(1).tif",
+    "source": "MapBiomas C5 2025 · label kelas dari CSV pengguna",
+    "metadata": "18 kelas ditemukan pada footprint X8; warna legenda visualisasi dipilih untuk WebGIS, bukan palet resmi MapBiomas.",
+    "bounds": [
+      [
+        -3.0688502765604326,
+        109.80367993532364
+      ],
+      [
+        -0.32399994995348375,
+        111.34224400619641
+      ]
+    ],
+    "tiles": "assets/raster/variables/landcover/{z}/{x}/{y}.png",
+    "minNativeZoom": 5,
+    "maxNativeZoom": 12,
+    "legend": [
+      [
+        "#196b32",
+        "3 · Formasi hutan"
+      ],
+      [
+        "#167e75",
+        "5 · Mangrove"
+      ],
+      [
+        "#5a9b55",
+        "9 · Hutan tanaman (Forest Plantation)"
+      ],
+      [
+        "#66b7ca",
+        "11 · Lahan basah"
+      ],
+      [
+        "#b8bf58",
+        "12 · Savana"
+      ],
+      [
+        "#95b779",
+        "13 · Tumbuhan non-hutan lainnya"
+      ],
+      [
+        "#e4b45c",
+        "21 · Pertanian lainnya"
+      ],
+      [
+        "#d75c54",
+        "24 · Permukiman"
+      ],
+      [
+        "#bcb5a7",
+        "25 · Nonvegetasi lainnya"
+      ],
+      [
+        "#8d6e63",
+        "30 · Lubang tambang"
+      ],
+      [
+        "#62a3bb",
+        "31 · Tambak"
+      ],
+      [
+        "#2e6db4",
+        "33 · Sungai, danau, laut"
+      ],
+      [
+        "#ed922b",
+        "35 · Sawit"
+      ],
+      [
+        "#ebd56c",
+        "40 · Sawah"
+      ],
+      [
+        "#c7a16a",
+        "48 · Tanaman tahunan"
+      ],
+      [
+        "#785b9d",
+        "49 · Karet"
+      ],
+      [
+        "#38665c",
+        "76 · Hutan rawa gambut"
+      ],
+      [
+        "#709844",
+        "80 · Kebun kayu (Timber Plantation)"
+      ]
+    ],
+    "kind": "categorical",
+    "opacity": 0.85,
+    "active": false,
+    "tileCount": 816
+  }
+]
